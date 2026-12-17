@@ -58,3 +58,4 @@ compile_commands.json
 # Local VS Code and CMake configuration
 /.vscode/
 /CMakeUserPresets.json
+__pycache__/
