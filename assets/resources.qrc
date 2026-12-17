@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>shaders/floor.glsl</file>
+        <file>shaders/lamp.frag</file>
+        <file>shaders/lamp.vert</file>
+        <file>shaders/mesh.frag</file>
+        <file>shaders/mesh.vert</file>
+        <file>shaders/phong.glsl</file>
+        <file>shaders/shadow.frag</file>
+        <file>shaders/shadow.glsl</file>
+        <file>shaders/stone.glsl</file>
+        <file>models/stone.glb</file>
+        <file>models/giant.glb</file>
+        <file>textures/stone.png</file>
+    </qresource>
+</RCC>
